@@ -1,0 +1,165 @@
+# .gitignore
+
+# Ignore OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Ignore IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ignore build and output directories
+build/
+dist/
+out/
+bin/
+obj/
+
+# Ignore dependency directories
+node_modules/
+vendor/
+bower_components/
+
+# Ignore log files
+*.log
+npm-debug.log*
+
+# Ignore environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Ignore coverage reports
+coverage/
+
+# Ignore macOS system files
+*.DS_Store
+
+# Ignore Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Ignore temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Ignore IDE specific files
+*.iml
+*.ipr
+*.iws
+
+# Ignore configuration files
+*.cfg
+*.conf
+*.config
+
+# Ignore database files
+*.sqlite
+*.db
+*.sqlite3
+*.mdb
+
+# Ignore binary files
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Ignore lock files
+*.lock
+
+# Ignore cache directories
+.cache/
+tmp/
+temp/
+
+# Ignore IDE generated files
+*.userprefs
+*.pydevproject
+*.metadata
+*.classpath
+*.project
+*.settings/
+
+# Ignore coverage reports
+*.lcov
+*.gcda
+*.gcno
+*.gcov
+
+# Ignore test output
+test-results/
+test-reports/
+
+# Ignore IDE specific files
+*.sublime-workspace
+*.sublime-project
+
+# Ignore package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Ignore editor temporary files
+*.swp
+*.swo
+*.un~
+*.orig
+
+# Ignore IDE specific files
+*.vscode/
+*.idea/
+*.vscode-test/
+
+# Ignore build artifacts
+*.jar
+*.war
+*.ear
+*.class
+*.o
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE specific files
+*.iml
+*.ipr
+*.iws
+*.iws.xml
+
+# Ignore IDE specific files
+*.DS_Store
+*._*
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.AppleDouble
+.LSOverride
+
+# Ignore IDE specific files
+*.swp
+*.swo
+*.orig
+*.rej
+*.bak
+*.tmp
+*.old
+*.log
+
+# Ignore IDE specific files
+*.pyc
+*.pyo
+*.pyd
+*.py[cd]
